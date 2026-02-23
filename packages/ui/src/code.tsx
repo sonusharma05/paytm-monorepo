@@ -1,11 +1,8 @@
-import { type JSX } from "react";
+export default function Home() {
+  return (
+      <h1 className="text-3xl font-bold underline">
+      Hello world!
+    </h1>
 
-export function Code({
-  children,
-  className,
-}: {
-  children: React.ReactNode;
-  className?: string;
-}): JSX.Element {
-  return <code className={className}>{children}</code>;
+  );
 }
